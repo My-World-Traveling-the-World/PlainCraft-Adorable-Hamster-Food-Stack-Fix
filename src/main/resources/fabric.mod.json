@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_adorable_hamster_food_stack_fix",
+  "version": "${version}",
+  "name": "PlainCraft Adorable Hamster Food Stack Fix",
+  "description": "Restores stacking for configurable foods from Adorable Hamster Pets without modifying the upstream mod or saved worlds.",
+  "authors": ["Plain Craft"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["local.plaincraft.hamsterfoodstackfix.HamsterFoodStackFix"]
+  },
+  "mixins": ["plaincraft-adorable-hamster-food-stack-fix.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "adorablehamsterpets": "=3.6.0-1.21.1+fabric"
+  }
+}
